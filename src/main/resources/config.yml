@@ -1,0 +1,12 @@
+# Log every detected mismatch between a home's cached world and its stored world.
+# Lines are written at INFO level with a [DEBUG] prefix, because the default server
+# logging configuration discards real DEBUG records.
+debug: true
+
+# All messages use MiniMessage: https://docs.papermc.io/adventure/minimessage/format/
+# Set a message to an empty string to disable it.
+messages:
+  # Sent when a home's world is not loaded and the teleport is cancelled.
+  # Placeholders: <home>, <world>
+  world-not-loaded: "<red>Cannot teleport to home <yellow><home></yellow>: world <yellow><world></yellow> is not loaded."
+  reloaded: "<green>SunLight-home-fix configuration reloaded."

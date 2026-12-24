@@ -1,0 +1,18 @@
+name: SunLight-home-fix
+version: '${project.version}'
+main: pl.nightland.sunlighthomefix.SunLightHomeFixPlugin
+api-version: '26.3'
+description: Fixes SunLight homes teleporting players to the right coordinates in the wrong world.
+author: NightLand.pl
+depend: [SunLight]
+
+commands:
+  sunlight-home-fix:
+    description: SunLight-home-fix administration.
+    usage: /<command> reload
+    permission: sunlighthomefix.reload
+
+permissions:
+  sunlighthomefix.reload:
+    description: Allows reloading the SunLight-home-fix configuration.
+    default: op
