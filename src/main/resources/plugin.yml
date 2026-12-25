@@ -1,9 +1,10 @@
 name: SunLight-home-fix
 version: '${project.version}'
-main: pl.nightland.sunlighthomefix.SunLightHomeFixPlugin
+main: fyi.ozelot.sunlighthomefix.SunLightHomeFixPlugin
 api-version: '26.3'
 description: Fixes SunLight homes teleporting players to the right coordinates in the wrong world.
-author: NightLand.pl
+author: Ozelot
+website: https://ozelot.fyi
 depend: [SunLight]
 
 commands:

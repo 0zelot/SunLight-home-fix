@@ -59,6 +59,10 @@ mvn package
 
 The jar is written to `target/`.
 
+## Author
+
+Ozelot - [ozelot.fyi](https://ozelot.fyi) - contact@ozelot.fyi
+
 ## License
 
 [MIT](LICENSE)
