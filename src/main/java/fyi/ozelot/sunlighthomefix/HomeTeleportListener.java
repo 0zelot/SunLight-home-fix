@@ -1,4 +1,4 @@
-package pl.nightland.sunlighthomefix;
+package fyi.ozelot.sunlighthomefix;
 
 import net.kyori.adventure.text.minimessage.tag.resolver.Placeholder;
 import org.bukkit.Bukkit;

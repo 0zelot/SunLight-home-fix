@@ -1,4 +1,4 @@
-package pl.nightland.sunlighthomefix;
+package fyi.ozelot.sunlighthomefix;
 
 import java.util.List;
 

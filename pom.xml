@@ -4,13 +4,22 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>pl.nightland</groupId>
+    <groupId>fyi.ozelot</groupId>
     <artifactId>SunLight-home-fix</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
     <name>SunLight-home-fix</name>
     <description>Fixes SunLight homes teleporting players to the right coordinates in the wrong world.</description>
+    <url>https://ozelot.fyi</url>
+
+    <developers>
+        <developer>
+            <name>Ozelot</name>
+            <email>contact@ozelot.fyi</email>
+            <url>https://ozelot.fyi</url>
+        </developer>
+    </developers>
 
     <licenses>
         <license>
